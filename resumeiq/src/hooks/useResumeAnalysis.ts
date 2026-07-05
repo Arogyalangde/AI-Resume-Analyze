@@ -106,3 +106,4 @@ setAnalysisState('complete');
 
   return { analysisState, uploadProgress, result, fileName, analyzeResume, reset };
 }
+
